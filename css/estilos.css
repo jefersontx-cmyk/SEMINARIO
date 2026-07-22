@@ -1,9 +1,9 @@
 :root{
-  --azul:#1a3a5c;
-  --dorado:#c9a84c;
+  --azul:#10254f;
+  --dorado:#d9b83e;
   --crema:#f5f0e8;
-  --verde:#2d5a3d;
-  --rojo:#8b2e2e;
+  --verde:#3a5e34;
+  --rojo:#8b3a2e;
   --blanco:#fdfaf5;
   --gris:#6b6560;
 }
@@ -115,8 +115,8 @@ footer{
 }
 
 :root{
-  --azul:#1a3a5c;--dorado:#c9a84c;--crema:#f5f0e8;
-  --verde:#2d5a3d;--rojo:#8b2e2e;--blanco:#fdfaf5;--gris:#6b6560;
+  --azul:#10254f;--dorado:#d9b83e;--crema:#f5f0e8;
+  --verde:#3a5e34;--rojo:#8b3a2e;--blanco:#fdfaf5;--gris:#6b6560;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}

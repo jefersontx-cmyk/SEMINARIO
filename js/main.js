@@ -190,6 +190,14 @@ document.addEventListener('DOMContentLoaded', () => {
     if (firstLink) firstLink.focus();
   }
 
+  function handleResize() {
+    if (window.innerWidth > 900 && navLinks.classList.contains('open')) {
+      closeMobileNav();
+    }
+  }
+
+  window.addEventListener('resize', throttle(handleResize, 150));
+
   if (navToggle && navLinks) {
     navToggle.addEventListener('click', () => {
       const isOpen = navLinks.classList.contains('open');
@@ -201,6 +209,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (navLinks.classList.contains('open')) closeMobileNav();
       });
     });
+
+    if (navClose) {
+      navClose.addEventListener('click', closeMobileNav);
+    }
 
     if (navClose) {
       navClose.addEventListener('click', closeMobileNav);
